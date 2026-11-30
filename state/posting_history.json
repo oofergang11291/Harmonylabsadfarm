@@ -302,10 +302,17 @@
           "day": 13,
           "due_at": "2026-11-30T03:10:00.000Z",
           "image": "ad_13.png"
+        },
+        {
+          "buffer_post_id": "6b0cd765fdca5b489422a02a",
+          "date": "2026-11-30",
+          "day": 14,
+          "due_at": "2026-12-01T03:10:00.000Z",
+          "image": "ad_14.png"
         }
       ],
-      "last_queued_date": "2026-11-29",
-      "next_day": 14
+      "last_queued_date": "2026-11-30",
+      "next_day": 15
     }
   }
 }
