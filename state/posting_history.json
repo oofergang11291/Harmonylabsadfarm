@@ -351,10 +351,17 @@
           "day": 20,
           "due_at": "2026-12-07T03:10:00.000Z",
           "image": "ad_20.png"
+        },
+        {
+          "buffer_post_id": "6b17a73beec48920d0f265c4",
+          "date": "2026-12-08",
+          "day": 21,
+          "due_at": "2026-12-09T03:10:00.000Z",
+          "image": "ad_21.png"
         }
       ],
-      "last_queued_date": "2026-12-07",
-      "next_day": 21
+      "last_queued_date": "2026-12-08",
+      "next_day": 22
     }
   }
 }
