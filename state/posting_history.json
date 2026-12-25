@@ -463,10 +463,17 @@
           "day": 6,
           "due_at": "2026-12-24T03:10:00.000Z",
           "image": "ad_06.png"
+        },
+        {
+          "buffer_post_id": "6b2db44e2b0a8710749aaf86",
+          "date": "2026-12-25",
+          "day": 7,
+          "due_at": "2026-12-25T03:10:00.000Z",
+          "image": "ad_07.png"
         }
       ],
-      "last_queued_date": "2026-12-24",
-      "next_day": 7
+      "last_queued_date": "2026-12-25",
+      "next_day": 8
     }
   }
 }
