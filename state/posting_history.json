@@ -519,10 +519,17 @@
           "day": 14,
           "due_at": "2027-01-01T03:10:00.000Z",
           "image": "ad_14.png"
+        },
+        {
+          "buffer_post_id": "6b384ec6392b2fb2d301a802",
+          "date": "2027-01-02",
+          "day": 15,
+          "due_at": "2027-01-02T03:10:00.000Z",
+          "image": "ad_15.png"
         }
       ],
-      "last_queued_date": "2027-01-01",
-      "next_day": 15
+      "last_queued_date": "2027-01-02",
+      "next_day": 16
     }
   }
 }
